@@ -43,9 +43,23 @@ void task1()
 	std::cout << "Liczba dodatnia pobrana od uzytkownika " << numberFromUser << "\n";
 }
 
+//Napisz program, który wylosuje liczbę a następnie uzytkownik będzie musiał ją zgadnąć.
+void task2()
+{
+	int randomNumber;
+
+	srand(time(NULL));
+
+	randomNumber = rand() % 101;
+	std::cout << randomNumber << "\n";
+
+
+
+}
+
 int main()
 {
 	setlocale(LC_CTYPE, "polish");
 
-	task1();
+	task2();
 }
