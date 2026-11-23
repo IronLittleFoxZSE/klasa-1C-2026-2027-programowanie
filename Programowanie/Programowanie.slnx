@@ -13,4 +13,7 @@
   <Folder Name="/03. Decision instructions/01. Instruction If/">
     <Project Path="InstructionIfConsoleApplication/InstructionIfConsoleApplication.vcxproj" Id="9695ac45-eb8e-426d-b824-c17d35fa265c" />
   </Folder>
+  <Folder Name="/03. Decision instructions/02. Loop DoWhile/">
+    <Project Path="LoopDoWhileConsoleApplication/LoopDoWhileConsoleApplication.vcxproj" Id="7a431ce5-8147-423a-a73a-59fe525bc41d" />
+  </Folder>
 </Solution>
