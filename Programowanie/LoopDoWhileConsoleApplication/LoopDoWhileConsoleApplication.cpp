@@ -266,6 +266,7 @@ void task5()
 	std::cout << "Średnia " << avg << "\n";
 }
 
+
 int main()
 {
 	setlocale(LC_CTYPE, "polish");

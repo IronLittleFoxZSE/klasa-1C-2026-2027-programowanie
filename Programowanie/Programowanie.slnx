@@ -16,4 +16,7 @@
   <Folder Name="/03. Decision instructions/02. Loop DoWhile/">
     <Project Path="LoopDoWhileConsoleApplication/LoopDoWhileConsoleApplication.vcxproj" Id="7a431ce5-8147-423a-a73a-59fe525bc41d" />
   </Folder>
+  <Folder Name="/03. Decision instructions/03. Loop While/">
+    <Project Path="LoopWhileConsoleApplication/LoopWhileConsoleApplication.vcxproj" Id="b0f76d20-4a6b-4d35-b0f2-fea55e7dbde5" />
+  </Folder>
 </Solution>
